@@ -1,0 +1,149 @@
+{
+ "country": {
+  "code": "BR-PE-SANTA-CRUZ-DO-CAPIBARIBE",
+  "name": "Santa Cruz do Capibaribe",
+  "slug": "brazil-santa-cruz-do-capibaribe-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Santa Cruz do Capibaribe (SAPL)",
+   "email": "sapl@santacruzdocapibaribe.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Santa Cruz do Capibaribe, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.santacruzdocapibaribe.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Santa Cruz do Capibaribe, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Santa Cruz do Capibaribe, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.santacruzdocapibaribe.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "2 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-03745": {
+   "label": "Lei nº 3.745, de 10 de outubro de 2023",
+   "title": "AUTORIZA QUE A REDE MUNICIPAL DE SAÚDE E ASSISTÊNCIA SOCIAL DISPONIBILIZE AVALIAÇÃO PSICOLÓGICA AOS ALUNOS DA REDE MUNICIPAL DE ENSINO NO INÍCIO DE CADA ANO LETIVO E A CADA SEMESTRE.",
+   "kind": "law",
+   "enacted": "2023-10-10",
+   "published": "2023-10-10",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/6165",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03744": {
+   "label": "Lei nº 3.744, de 10 de outubro de 2023",
+   "title": "Dispõe sobre a criação do \"Programa Boa Noite PET\" no âmbito no Município de Santa Cruz do Capibaribe e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-10-10",
+   "published": "2023-10-10",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/6164",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-03745",
+   "short": "Lei 3745/2023",
+   "title": "Lei nº 3.745, de 10 de outubro de 2023",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/6165",
+   "first_law": "lei-2023-03745",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-10",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2023/6165/lei_3.745-2023-_autoriza_que_a_rede_municipal_de_saude_e_assistencia_social_disponibilize_avaliacao_psicologica_aos_alunos_da_rede_municipal_de_ensino.pdf",
+     "sha256": "6f3e85c243228f34eb1d10950337c0b0ccbcfc62c8aff88b50ac8005bd59016e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.745/2023 Autoriza que a rede municipal de saúde e assistência social disponibilize avaliação psicológica aos alunos da rede municipal de ensino no início de cada ano letivo e a cada semestre.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei nº 79/2023, de autoria do Exmo. Vereador NAILSON RAMOS DA SILVA.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - A Rede Municipal de Educação fica autorizada a aplicar a cada início de ano letivo, e a cada semestre uma avaliação psicológica aos alunos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A assistência de que trata a presente Lei será ministrada por uma equipe multidisciplinar composta por psicólogos e assistentes sociais da rede municipal de saúde.\n§ 1º - A Secretaria Municipal de Educação, em conjunto com a Secretaria Municipal de Saúde, ficará encarregada de elaborar o calendário para a aplicação da avaliação descrita no art. 1º desta Lei.\n§ 2º - O aluno que já estiver sendo assistido por profissionais ou instituição na rede privada deverá comprovar através de atestado ou declaração.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O estabelecimento da forma e do conteúdo da Campanha ficarão a critério dos órgãos municipais competentes e serão regulamentados por decreto.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entra em vigor na data de sua publicação oficial.\nCâmara Municipal de Santa Cruz do Capibaribe, 10 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.745, de 10 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03744",
+   "short": "Lei 3744/2023",
+   "title": "Lei nº 3.744, de 10 de outubro de 2023",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/6164",
+   "first_law": "lei-2023-03744",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-10-10",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2023/6164/lei_3.744-2023-_dispoe_sobre_a_criacao_do_programa_boa_noite_pet_no_ambito_no_municipio_de_santa_cruz_do_capibaribe_e_da_outras_providencias.pdf",
+     "sha256": "e6eac8765e5466881fbdd3246ad8e6b998d61fcee31ee40341b880bfd210dcd0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.744/2023 Dispõe sobre a criação do \"Programa Boa Noite PET\" no âmbito no Município de Santa Cruz do Capibaribe e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei nº 06/2023, de autoria da Exma. Vereadora Rozângela Maria dos Santos.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado o Programa Boa Noite PET, que visa oferecer e disponibilizar atendimento veterinário na AME Animal no período noturno, das 18:00 às 22:00 horas, em todos os dias úteis do calendário anual.\nParágrafo Único. A Secretaria Municipal de Meio Ambiente deverá, amplamente divulgar a extensão dos horários de atendimento nas plataformas digitais oficiais do município, bem como nos espaços usados pelo poder público em rádios e blogs.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Mensalmente, a Secretaria Municipal de Meio Ambiente deverá, disponibilizar relatórios com todas as informações e balanço dos atendimentos realizados através de um banco de dados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Caberá ao Poder Executivo Municipal providenciar os meios necessários para a regulamentação, implantação e manutenção do referido Programa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Santa Cruz do Capibaribe, 10 de outubro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.744, de 10 de outubro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
