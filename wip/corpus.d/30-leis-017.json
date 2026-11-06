@@ -1,0 +1,1020 @@
+{
+ "country": {
+  "code": "BR-PE-SANTA-CRUZ-DO-CAPIBARIBE",
+  "name": "Santa Cruz do Capibaribe",
+  "slug": "brazil-santa-cruz-do-capibaribe-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Santa Cruz do Capibaribe (SAPL)",
+   "email": "sapl@santacruzdocapibaribe.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Santa Cruz do Capibaribe, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.santacruzdocapibaribe.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Santa Cruz do Capibaribe, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Santa Cruz do Capibaribe, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.santacruzdocapibaribe.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "16 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2022-03509": {
+   "label": "Lei nº 3.509, de 23 de setembro de 2022",
+   "title": "Denomina nome de Rua JOSEFA MARIA MIRANDA DE OLIVEIRA, em nosso município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-23",
+   "published": "2022-09-23",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3253",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03508": {
+   "label": "Lei nº 3.508, de 23 de setembro de 2022",
+   "title": "Denomina nome de Rua Severino Barros da Silva (Seu Biu), em nosso município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-23",
+   "published": "2022-09-23",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3252",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03507": {
+   "label": "Lei nº 3.507, de 23 de setembro de 2022",
+   "title": "Denomina nome de Rua Manoel Rosa de Lima (Mané Dandin), em nosso município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-23",
+   "published": "2022-09-23",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3251",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03506": {
+   "label": "Lei nº 3.506, de 23 de setembro de 2022",
+   "title": "Denomina nome de Rua Isaque Teodoro Aragão (Bibiu de Nicolau ou Bibiu Aragão) em nosso município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-23",
+   "published": "2022-09-23",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3250",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03505": {
+   "label": "Lei nº 3.505, de 23 de setembro de 2022",
+   "title": "Institui a Política Municipal de Combate Comunitário à Violência Doméstica e Familiar contra a Mulher, estabelece diretrizes e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-23",
+   "published": "2022-09-23",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3249",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03502": {
+   "label": "Lei nº 3.502, de 23 de setembro de 2022",
+   "title": "Estabelece Critérios para a Promoção da Acessibilidade das Pessoas com Transtorno do Espectro Autista - TEA com Reserva de 1 (uma) Vaga nos Estacionamentos de veículos em áreas Pública no Município de Santa Cruz do Capibaribe e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-23",
+   "published": "2022-09-23",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3246",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03501": {
+   "label": "Lei nº 3.501, de 23 de setembro de 2022",
+   "title": "Dispõe sobre o Programa de Turismo Educativo para os alunos da Rede Municipal de Ensino, acrescenta artigos à Lei nº 2.609/2017 e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-23",
+   "published": "2022-09-23",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3245",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03500": {
+   "label": "Lei nº 3.500, de 23 de setembro de 2022",
+   "title": "\"Dispõe sobre a responsabilidade de os condomínios residenciais do município de Santa Cruz do Capibaribe/PE comunicarem ocorrências de violência doméstica e familiar contra mulheres, crianças, adolescentes, idosos e pessoas com deficiência, e dá outras providências.\"",
+   "kind": "law",
+   "enacted": "2022-09-23",
+   "published": null,
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3244",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03499": {
+   "label": "Lei nº 3.499, de 23 de setembro de 2022",
+   "title": "Autoriza o Poder Executivo a Criar o Conselho Municipal dos Direitos da População LGBTQIA+ em Santa Cruz do Capibaribe e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-23",
+   "published": "2022-09-23",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3243",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03498": {
+   "label": "Lei nº 3.498, de 23 de setembro de 2022",
+   "title": "Institui o programa Licitação Sustentável, no âmbito do Município de Santa Cruz do Capibaribe e dá outras providências",
+   "kind": "law",
+   "enacted": "2022-09-23",
+   "published": "2022-09-23",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3242",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03497": {
+   "label": "Lei nº 3.497, de 23 de setembro de 2022",
+   "title": "Institui a Campanha Permanente de Conscientização do Uso Saudável das Redes Sociais e Combate ao Cyberbullyng e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-23",
+   "published": "2022-09-23",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3241",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03496": {
+   "label": "Lei nº 3.496, de 13 de setembro de 2022",
+   "title": "Altera a Lei Municipal nº 3.386/2022 em seu artigo 3º, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-13",
+   "published": "2022-09-13",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3191",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03495": {
+   "label": "Lei nº 3.495, de 9 de setembro de 2022",
+   "title": "Implementa a obrigatoriedade de capacitação dos professores da rede de ensino publica ou privada para atuação na promoção da igualdade racial, no âmbito do município de Santa Cruz do Capibaribe/PE, e dá outras providencias.",
+   "kind": "law",
+   "enacted": "2022-09-09",
+   "published": "2022-09-09",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3190",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03478": {
+   "label": "Lei nº 3.478, de 8 de julho de 2022",
+   "title": "Dispõe sobre a obrigatoriedade de inclusão de alimentos da agricultura familiar, preferencialmente de produção com base agroecológica ou orgânica, na alimentação fornecida aos pacientes dos hospitais da rede pública de Santa Cruz do Capibaribe",
+   "kind": "law",
+   "enacted": "2022-07-08",
+   "published": "2022-07-08",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/1996",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03477": {
+   "label": "Lei nº 3.477, de 8 de julho de 2022",
+   "title": "Dispõe sobre a obrigatoriedade da análise do saneamento nas ruas antes de serem pavimentadas com qualquer natureza de matéria-prima.",
+   "kind": "law",
+   "enacted": "2022-07-08",
+   "published": "2022-07-08",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/1995",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03476": {
+   "label": "Lei nº 3.476, de 8 de julho de 2022",
+   "title": "Que dispõe sobre a exigência de implantação de Banheiros Químicos em eventos promovidos em via pública nesta cidade e dá outras providências",
+   "kind": "law",
+   "enacted": "2022-07-08",
+   "published": "2022-07-08",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/1994",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2022-03509",
+   "short": "Lei 3509/2022",
+   "title": "Lei nº 3.509, de 23 de setembro de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3253",
+   "first_law": "lei-2022-03509",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-23",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/3253/lei_3.509-2022-_denomina_nome_de_rua_josefa_maria_miranda_de_oliveira_em_nosso_municipio_e_da_outras_providencias..pdf",
+     "sha256": "27719e03e0b1213d71a484c5e1ee02f98583f88bc55dcd96984b07f98bf04f18",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.509/2022 Denomina nome de Rua JOSEFA MARIA MIRANDA DE OLIVEIRA, em nosso município e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 65/2022-Leg., de autoria do Exmo. Vereador José Ailton Oliveira Borges:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua JOSEFA MARIA MIRANDA DE OLIVEIRA, ao Logradouro: Rua Projetada 05, Loteamento Leonor, no Bairro Santo Agostinho, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Chefe do Poder Executivo autorizado a mandar confeccionar a placa relativa à denominação de que trata o artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 23 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.509, de 23 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03508",
+   "short": "Lei 3508/2022",
+   "title": "Lei nº 3.508, de 23 de setembro de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3252",
+   "first_law": "lei-2022-03508",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-23",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/3252/lei_3.508-2022_-_denomina_nome_de_rua_severino_barros_da_silva_seu_biu_em_nosso_municipio_e_da_outras_providencias..pdf",
+     "sha256": "0048efc5f691ab25e8496db14d9aa781a5993295881849463f7d43c2abf8da7f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.508/2022 Denomina nome de Rua Severino Barros da Silva (Seu Biu), em nosso município e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 29/2022-Leg., de autoria da Exma. Vereadora Jéssyca Mônica de Lima Cavalcanti:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Severino Barros da Silva (Seu Biu), a Rua Projetada nº18 (código 00110-4), Loteamento Portal Santa Cruz, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Chefe do Poder Executivo autorizado a mandar confeccionar a placa relativa à denominação de que trata o artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 23 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.508, de 23 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03507",
+   "short": "Lei 3507/2022",
+   "title": "Lei nº 3.507, de 23 de setembro de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3251",
+   "first_law": "lei-2022-03507",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-23",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/3251/lei_3.507-2022_-_denomina_nome_de_rua_manoel_rosa_de_lima_mane_dandin_em_nosso_municipio_e_da_outras_providencias..pdf",
+     "sha256": "3f24e29c55c1af7cd763fc1d42927652598b59ddf00d36df2ecd5c868258e908",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.507/2022 Denomina nome de Rua Manoel Rosa de Lima (Mané Dandin), em nosso município e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 28/2022-Leg., de autoria da Exma. Vereadora Jéssyca Mônica de Lima Cavalcanti:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Manoel Rosa de Lima, a Rua Projetada nº08 (código 00964-1), Loteamento Portal Santa Cruz, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Chefe do Poder Executivo autorizado a mandar confeccionar a placa relativa à denominação de que trata o artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 23 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.507, de 23 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03506",
+   "short": "Lei 3506/2022",
+   "title": "Lei nº 3.506, de 23 de setembro de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3250",
+   "first_law": "lei-2022-03506",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-23",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/3250/lei_3.506-2022_-_denomina_nome_de_rua_isaque_teodoro_aragao_bibiu_de_nicolau_ou_bibiu_aragao_em_nosso_municipio_e_da_outras_providencias..pdf",
+     "sha256": "2aaa990fc40af4c3cb22947c31231c85327b7a0ac8cc81aa0a8daf35aa4d4cdd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.506/2022 Denomina nome de Rua Isaque Teodoro Aragão (Bibiu de Nicolau ou Bibiu Aragão) em nosso município e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 27/2022-Leg., de autoria da Exma. Vereadora Jéssyca Mônica de Lima Cavalcanti:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada Rua Isaque Teodoro Aragão, a Rua Projetada nº11 (código 00358-1), Loteamento Portal Santa Cruz, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Chefe do Poder Executivo autorizado a mandar confeccionar a placa relativa à denominação de que trata o artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 23 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.506, de 23 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03505",
+   "short": "Lei 3505/2022",
+   "title": "Lei nº 3.505, de 23 de setembro de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3249",
+   "first_law": "lei-2022-03505",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-23",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/3249/lei_3.505-2022_-_.pdf",
+     "sha256": "b82e03d90ca50ed8c5fc4ef203e11f0fbc84c1535c3451562aae0399e6f21f3c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.505/2022 Institui a Política Municipal de Combate Comunitário à Violência Doméstica e Familiar contra a Mulher, estabelece diretrizes e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 22/2022-Leg., de autoria do Exmo. Vereador Emanuel Souza Ramos:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Política Municipal de Combate Comunitário à Violência Doméstica e Familiar Contra a Mulher no Município de Santa Cruz do Capibaribe.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A política pública instituída por esta Lei tem como objetivo a conscientização da população em geral sobre a necessidade de denunciar, socorrer, tomar as providências pertinentes acerca de qualquer informação ou mesmo suspeita de violência doméstica e familiar contra a mulher a que tomarem conhecimento dentro da comunidade, bairro ou condomínio em que vivem, ou em qualquer lugar que seja, casa vizinha, ruas, bares, clubes, hospitais e até mesmo templos religiosos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Considera-se violência doméstica e familiar contra a mulher qualquer ação ou omissão baseada no gênero, que cause morte, lesão, sofrimento físico, sexual ou psicológico e dano moral ou patrimonial, para fins desta lei, em consonância com o que dispõe a Lei Federal nº 11.340, de 7 de agosto de 2006, conhecida como Lei Maria da Penha.\nParágrafo único. Para fins de aplicação do caput do art. 3º, compreendem-se os atos praticados:\nI - No âmbito da unidade doméstica, compreendida como o espaço de convívio permanente de pessoas, com ou sem vínculo familiar, inclusive às esporadicamente agregadas;\nII - No âmbito da família, compreendida como a comunidade formada por indivíduos que são ou se consideram aparentados, unidos por laços naturais, por afinidade ou por vontade expressa;\nIII - Em qualquer relação íntima de afeto, na qual o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Para os fins de aplicação desta lei, entende-se por:\nI - Violência física - qualquer conduta que ofenda a integridade ou saúde corporal da ofendida;\nII - Violência psicológica - qualquer conduta que cause dano emocional e diminuição da autoestima da ofendida, ou que lhe prejudique e perturbe o pleno desenvolvimento, ou que vise degradar ou controlar suas ações, comportamentos, crenças e decisões, mediante ameaça, constrangimento, humilhação, manipulação, isolamento, vigilância constante, perseguição contumaz, insulto, chantagem, ridicularização, exploração e limitação do direito de ir e vir ou qualquer outro meio que lhe cause prejuízo à saúde psicológica e à autodeterminação;\nIII - Violência sexual - qualquer conduta que constranja a ofendida a presenciar, a manter ou a participar de relação sexual não desejada, mediante intimidação, ameaça, coação ou uso da força; que a induza a comercializar ou a utilizar, de qualquer modo, a sua sexualidade, que a impeça de usar qualquer método contraceptivo ou que a force ao matrimônio, à gravidez, ao aborto ou à prostituição, mediante coação, chantagem, suborno ou manipulação; ou que limite ou anule o exercício de seus direitos sexuais e reprodutivos;\nIV - Violência patrimonial - qualquer conduta que configure retenção, subtração, destruição parcial ou total de objetos, instrumentos de trabalho, documentos pessoais, bens, valores e direitos ou recursos econômicos da ofendida, incluindo os destinados a satisfazer suas necessidades;\nV - Violência moral - qualquer conduta que configure calúnia, difamação ou injúria à ofendida.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Considera-se, ainda, feminicídio matar uma mulher em razão da condição do sexo feminino, de acordo com disposição contida na Lei Federal 13.104, de 09 de março de 2015 e eventuais alterações que lhe sobrevenham.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° O Poder Público, por meio de seus órgãos competentes, poderá criar programas e convênios com a comunidade geral para a realização de palestras, encontros e debates para orientação da população sobre quais as medidas e providências a serem adotadas em casos que envolvem violência doméstica e familiar contra a mulher.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° As palestras, encontros e debates a que se referem o artigo anterior poderão e deverão ser realizados em locais de ampla circulação, e ministradas, preferencialmente, por pessoas especialistas ou pessoas com experiência na questão da violência doméstica e familiar contra a mulher, como juristas, professores, juízes, promotores, delegados de polícia, psicólogos, entre outros, incluindo mulheres que já sofreram ou foram vítimas de violência doméstica contra a mulher.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° O Poder Público Municipal priorizará a realização dos eventos acima mencionados em locais que concentrem altos índices de violência doméstica e familiar contra a mulher, conforme dados divulgados pela Secretaria de Segurança Pública do Estado.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9°",
+       "kind": "article",
+       "text": "Art. 9° Esta Lei será regulamentada no prazo de 60 (sessenta) dias a contar da publicação desta Lei.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10°",
+       "kind": "article",
+       "text": "Art. 10° As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias e suplementadas, se necessário.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11°",
+       "kind": "article",
+       "text": "Art. 11° Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 23 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.505, de 23 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03502",
+   "short": "Lei 3502/2022",
+   "title": "Lei nº 3.502, de 23 de setembro de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3246",
+   "first_law": "lei-2022-03502",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-23",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/3246/lei_3.502-2022.pdf",
+     "sha256": "5431cc52b48ae2438b58e2ea5955481e40b5ab874e2394ea64853f7e35fcf1a9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.502/2022 Estabelece Critérios para a Promoção da Acessibilidade das Pessoas com Transtorno do Espectro Autista - TEA Reserva mínima de 1 (uma) Vaga nos Estacionamentos de veículos em áreas Pública no Município de Santa Cruz do Capibaribe e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 14/2022-Leg., de autoria do Exmo. Vereador José Ademir Pereira:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica estabelecido critérios para a promoção da acessibilidade das pessoas com Transtorno do Espectro Autista - TEA com reserva de vagas devidamente sinalizada em áreas de estacionamento de veículos localizadas em vias e/ou espaços públicos e estabelecimentos da inciativa privada que tenham grande circulação no Município de Santa Cruz do Capibaribe.\nParágrafo único. As vagas a que se refere o caput deste artigo deverão ser em número equivalente a 2% (dois por cento) do total ofertado, garantida no mínimo, 1 (uma) vaga devidamente sinalizada com o símbolo universal do autismo - um laço com estampa de quebra-cabeça e especificações técnicas do desenho e traçado, em conformidade com as normas técnicas vigentes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para efeito desta Lei, as vagas a que se refere o caput do artigo 1º, não se confundem com as já existentes para deficientes físicos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Administração Pública Municipal poderá fornecer autorização especial para o uso das vagas disciplinadas no artigo 1º, com credencial específica com o símbolo universal do autismo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° A identificação dos veículos para fins desta Lei deverá obedecer aos critérios definidos em legislação própria e normas complementares estabelecidas pelo poder executivo municipal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes com a execução desta lei correrão por conta de dotação própria do orçamento vigente, suplementares se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 23 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.502, de 23 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03501",
+   "short": "Lei 3501/2022",
+   "title": "Lei nº 3.501, de 23 de setembro de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3245",
+   "first_law": "lei-2022-03501",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-23",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/3245/lei_3.501-2022_.pdf",
+     "sha256": "90f02f70c8be0ef48e7e563230d57520a91ed8499631eb036b96c5156c18900c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.501/2022 Dispõe sobre o Programa de Turismo Educativo para os alunos da Rede Municipal de Ensino, acrescenta artigos à Lei nº 2.609/2017 e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 295/2021-Leg., de autoria do Exmo. Vereador Flávio Humberto Pontes da Silva:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam acrescentados à lei nº 2.609/2017, os artigos abaixo elencados:\nI - 'O Art. 4º- da Lei nº 2.609/2017, passará a vigorar com a seguinte redação:\n\"Art. 4º São objetivos do Programa:\nI - Possibilitar acesso dos alunos ao acervo cultural, artístico e turístico do Município;\nII - Promover a valorização do patrimônio histórico, turístico, paisagístico e ambiental;\nIII - garantir a democratização das informações culturais, artísticas, turísticas e históricas;\nIV - Desenvolver nos alunos uma compreensão integrada do conhecimento cultural, histórico, artístico e ambiental;\nV - Estimular e fortalecer a consciência crítica sobre a problemática ambiental, cultural e social;\nVI - Incentivar a participação individual e coletiva, permanente e responsável, na preservação do patrimônio histórico, cultural e paisagístico.\"\nII - Fica acrescentado o Art. 5º à Lei nº 2.609/2017, com a seguinte redação:\n\"Art. 5º Cada escola da Rede Municipal de Ensino deverá prever em seu calendário letivo anual, pelo menos uma vez, a realização de visita pedagógica no local de interesse, relacionado à sua proposta pedagógica, sempre sob a supervisão do corpo docente da instituição de ensino.\"\nIII - Fica acrescentado o Art. 6º à Lei nº 2.609/2017, com a seguinte redação:\n\"Art. 6º O Poder Público, para atingir o propósito manifestado neste programa, poderá realizar parcerias com órgãos competentes em matéria de educação, cultura e turismo, com instituições públicas, bem como da iniciativa privada, para a organização e realização dos roteiros de visitas, além de utilizar a estrutura de transporte escolar já disponível no âmbito da Secretaria Municipal de Educação.\"\nIV - Fica acrescentado o Art. 7º à Lei nº 2.609/2017, com a seguinte redação:\n\"Art. 7º O Poder Executivo regulamentará a presente Lei no prazo de 90 (noventa) dias, a contar de sua publicação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 23 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.501, de 23 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03500",
+   "short": "Lei 3500/2022",
+   "title": "Lei nº 3.500, de 23 de setembro de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3244",
+   "first_law": "lei-2022-03500",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-23",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/3244/lei_3.500-2022_-_dispoe_sobre_a_responsabilidade_de_os_condominios_residenciais_do_municipio.pdf",
+     "sha256": "a6d709a586b8e57642e93976bd5994827bc4a65df22d7b3b79eac41327320399",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.500/2022 Dispõe sobre a responsabilidade de os condomínios residenciais do município de Santa Cruz do Capibaribe/PE comunicarem ocorrências de violência doméstica e familiar contra mulheres, crianças, adolescentes, idosos e pessoas com deficiência, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 294/2021-Leg., de autoria do Exmo. Vereador Júlio César Gomes de Oliveira:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Os condomínios residenciais localizados no município de Santa Cruz do Capibaribe/PE, por meio de seus síndicos, administradores ou demais representantes devidamente constituídos, ficam obrigados a reportar às autoridades competentes as ocorrências de violência doméstica e familiar contra mulheres, crianças, adolescentes, idosos e pessoas com deficiência nas unidades condominiais e nas áreas comuns.\n§ 1º Todos os condomínios deverão adaptar seus respectivos Estatutos para incorporar, em seu texto, o objeto desta Lei.\n§ 2º Os condôminos, moradores, inquilinos que tiverem ciência de ocorrências de violência doméstica e familiar contra mulheres, crianças, adolescentes, idosos e pessoas com deficiência nas unidades condominiais e nas áreas comuns, ficam obrigados a comunicar imediatamente o síndico, administrador ou demais representantes devidamente constituídos.\n§ 3º A comunicação a que se refere o caput deste artigo deverá ser realizada por meio idôneo de fácil comprovação, inclusive eletrônico, ao síndico, administradores ou ao responsável do condomínio em caso de ocorrência em andamento e, nas demais hipóteses, no prazo de até vinte e quatro horas após a ciência do fato, nas formas legalmente admitidas, e deverá conter informações que possam contribuir para a identificação da possível vítima e do possível agressor.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os condomínios deverão afixar, nas áreas comuns e de circulação, cartazes, placas ou comunicados divulgando o disposto nesta Lei, bem como os canais oficiais para a denúncia de violência doméstica e familiar contra mulheres, crianças, adolescentes, idosos e pessoas com deficiência, quais sejam:\nI - Disque 100, para denúncia de violência aos direitos humanos;\nII - Disque 180, para denúncia de violência contra a mulher;\nIII - Disque 190, para acionar a Polícia Militar;\nIV - Casa da Mulher Nordestina;\nV - Delegacias de Defesa da Mulher - DDM;\nVI - Ministério Público;\nVII - Conselho Tutelar, para violência contra crianças e adolescentes;\nVIII - Outros serviços ofertados pela Municipalidade.\n§ 1º O descumprimento do disposto neste artigo poderá sujeitar o condomínio infrator às seguintes penalidades administrativas:\nI - advertência, quando da primeira autuação por infração;\nII - multa, a partir da segunda autuação.\n§ 2º A multa prevista no inciso II do § 1º deste artigo será correspondente ao valor de 05 (cinco) salários mínimos vigentes no país.\n§ 3º O valor arrecadado em decorrência da aplicação da multa prevista no inciso II do § 1º deste artigo será revertido em favor de fundos e programas municipais de proteção aos direitos da mulher, da criança, do adolescente, do idoso e das pessoas com deficiência.\n§ 4º O Poder Executivo poderá regulamentar esta Lei para melhor aplicabilidade no que diz respeito à cobrança da multa pelo seu descumprimento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo regulamentará esta Lei no que couber.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 23 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.500, de 23 de setembro de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03499",
+   "short": "Lei 3499/2022",
+   "title": "Lei nº 3.499, de 23 de setembro de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3243",
+   "first_law": "lei-2022-03499",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-23",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/3243/lei_3.499-2022_-_autoriza_o_poder_executivo_a_criar_o_conselho_municipal_dos_direitos_da_populacao_lgbtqia_em_santa_cruz_do_capibaribe_e_da_outras_providencias..pdf",
+     "sha256": "ea24188c47addd86a5c8a4b6cf5679f9c819bb6a8e0e4286102732262a3891fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.499/2022 Autoriza o Poder Executivo a Criar o Conselho Municipal dos Direitos da População LGBTQIA+ em Santa Cruz do Capibaribe e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 293/2021-Leg., de autoria da Exma. Vereadora Jéssyca Mônica de Lima Cavalcanti:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a instituir o Conselho Municipal dos Direitos da População LGBTQIA+ - órgão colegiado, autônomo e permanente de caráter consultivo, deliberativo, fiscalizador e propositivo vinculado ao Gabinete do Prefeito.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para efeitos desta Lei entende-se por população LGBTQI+ o conjunto de cidadãos assumidamente declarados lésbicas, gays, bissexuais, transexuais e trangêneros, que luta pelos direitos dos grupos sociais contra a discriminação, o preconceito e a homofobia.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Conselho Municipal dos Direitos da População LGBTQIA+ tem por objetivo atuar na promoção da cidadania e defesa dos direitos, assim como contribuir no combate à discriminação e violência contra a população LGBTQI+.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º São atribuições e competências do Conselho Municipal dos Direitos da População LGBTQIA+:\nI - Deliberar sobre as diretrizes a serem observadas na formulação e implementação das políticas LGBTQIA+;\nII - propor e contribuir para construção de políticas públicas LGBTQIA+;\nIII - acompanhar, monitorar e fiscalizar a implementação das políticas públicas LGBTQIA+;\nIV - propor, contribuir e realizar ações e atividades que promovam direitos sociais, políticos, civis, culturais e econômicos.\nV - colher denúncias, defender os direitos da população LGBTQIA+, pelos meios legais e parceiros disponíveis.\nVI - propor ao Poder Executivo Municipal e à Câmara Municipal a elaboração de projetos de lei que visem assegurar ou ampliar os direitos de Lésbicas, Gays, Bissexuais, Travestis e Transexuais;\nVII - fiscalizar o cumprimento da legislação que atenda às necessidades da população LGBTQIA+ no âmbito do Município;\nVIII - acompanhar o processo de elaboração do Projeto de Lei de Diretrizes Orçamentárias, do Projeto de Lei Orçamentária do Município e do Plano Plurianual, assim como atos normativos relevantes à população LGBTQIA+.\nIX - convocar e organizar a Conferência Municipal LGBTQIA+ buscando a integração entre as etapas municipais, estadual e nacional.\nXI - articular-se com os demais conselhos de políticas públicas e outros espaços de participação e controle social no Município.\nParágrafo único. Entende-se por políticas públicas LGBTQIA+ tanto as destinadas especificamente para a população LGBTQIA+, como aquelas que incluem a população LGBT entre os seus beneficiários.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## Capítulo II DA COMPOSIÇÃO\nArt. 5º O Conselho Municipal dos Direitos da População LGBTQIA+, de composição paritária, será integrado por 10 membros, sendo 05 titulares representantes do Poder Público e respectivo suplente e 05 titulares representantes da sociedade civil e respectivos suplentes, assim definidos:\nI - Pelo Poder Público, um representante titular e respectivo suplente de cada um dos seguintes órgãos:\na) Gabinete do Prefeito;\nb) Secretaria Municipal de Educação;\nc) Secretaria Municipal de Saúde;\nd) Secretaria Municipal de Assistência e Desenvolvimento Social;\ne) Secretaria Municipal de Defesa Social;\nII - pela sociedade civil, um representante e respectivo suplente de cada um dos seguintes seguimentos:\na) Gays;\nb) Lésbicas;\nc) Bissexuais;\nd) Travestis, transexuais e transgêneros;\ne) Entidades representativas;\n§ 1º Os seguimentos representantes da população LGBTQIA+ devem ser militantes em organizações com atuação na defesa e promoção dos direitos da população de lésbicas, gays, bissexuais, travestis e transexuais, com atuação devidamente comprovada.\n§ 2º Os representantes e respectivos suplentes do Poder Público Municipal serão indicados pelo Chefe do Poder Executivo.\n§ 3º O Chefe do Poder Executivo oficiará aos órgãos e entidades representantes da Sociedade Civil para indicar seus representantes.\n§ 4º Os representantes e respectivos suplentes dos seguimentos representam a população LGBT serão eleitos durante a Conferência Municipal.\n§ 5º O mandato dos conselheiros será de dois anos, sendo permitida uma reeleição para o mesmo cargo.\n§ 6º Os membros do Conselho perderão seus mandatos na ocorrência de qualquer um dos seguintes motivos:\na) faltar injustificadamente a três reuniões seguidas ou cinco alternadas;\nb) tornar-se incompatível com o cargo de Conselheiro por improbidade ou ilegalidade;\nc) concluírem seus mandatos.\n§ 7º As justificativas do Conselheiro faltoso deverão ser entregues por ofício ao Presidente do Conselho na primeira sessão a que ele comparecer.\n§ 8º No caso de vacância, será nomeado o respectivo suplente, sendo escolhido/indicado outro para a vaga de suplente, na forma estabelecida no Regimento Interno.\n§ 9º A função de conselheiro é considerada de interesse público relevante e não será remunerada.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## Capítulo III DA ELEIÇÃO DA MESA E FUNCIONAMENTO\nArt. 6º A mesa diretora do Conselho Municipal dos Direitos da População LGBTQIA+, será composta pela Presidência e Secretário.\nParágrafo único. O Presidente e o Secretário serão escolhidos entre seus pares, por meio de eleição direta, com mandato de dois anos, podendo ser reconduzido por igual período.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As demais regulamentações relativas ao Conselho Municipal dos Direitos da População LGBTQIA+ deverão constar do seu Regimento Interno.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## Capítulo IV DAS DISPOSIÇÕES GERAIS\nArt. 8º A convocação da Conferência Municipal prevista no inciso X do artigo 4º desta Lei para eleição dos representantes da sociedade civil deverá ser publicada no Diário Oficial do Município pelo menos 90 dias antes do término da gestão vigente.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Caberá ao Poder Executivo regulamentar a presente Lei em todos os aspectos necessários para a sua efetiva aplicação.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10º",
+       "kind": "article",
+       "text": "Art. 10º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 23 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.499, de 23 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03498",
+   "short": "Lei 3498/2022",
+   "title": "Lei nº 3.498, de 23 de setembro de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3242",
+   "first_law": "lei-2022-03498",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-23",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/3242/lei_3.498-2022_-_institui_o_programa_licitacao_sustentavel_no_ambito_do_municipio_de_santa_cruz_do_capibaribe_e_da_outras_providencias..pdf",
+     "sha256": "e314b298b28a0e7f369009a3fe56e4713103dc9475a3ce629e19c99fe7fb7295",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.498/2022 Institui o programa Licitação Sustentável, no âmbito do Município de Santa Cruz do Capibaribe e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 281/2021-Leg., de autoria do Exmo. Vereador Emanuel Souza Ramos:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º As especificações para a aquisição de bens, contratação de serviços e obras por parte dos órgãos e entidades da Administração Pública Municipal direta, autárquica e fundacional deverão conter considerações sociais e ambientais no processo de contratação pública, considerando fatores sustentáveis como os processos de extração ou fabricação, utilização e descarte dos produtos e matérias-primas como elemento motivador de todas as fases da contratação pública, desde o planejamento até a fiscalização da execução de contratos, assegurando os princípios da igualdade de tratamento, da não discriminação, do reconhecimento mútuo, da proporcionalidade, da transparência e da concorrência efetiva.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## Capítulo I DAS DISPOSIÇÕES GERAIS\nArt. 2º Os instrumentos convocatórios das licitações fundadas em exigências de natureza sustentável deverão ser formulados de forma a não frustrar a competitividade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os critérios e fatores sustentáveis a serem considerados devem sempre estar relacionados com o objeto do contrato e previstos em edital, além de não conferir à entidade contratante uma liberdade de escolha incondicional e arbitrária.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O planejamento e execução dos processos licitatórios em âmbito municipal deverão ser motivados com estímulos à redução de consumo, análise do ciclo de vida de produtos (produção, distribuição, uso e disposição) para determinar a vantajosidade econômica da oferta, estímulos para que os fornecedores assimilem a necessidade gradativa de oferecer ao mercado obras, produtos e serviços sustentáveis e fomento da inovação com uso racional de produtos com menor impacto ambiental negativo.\n§ 1º Na etapa de planejamento e motivação de quaisquer processos licitatórios em âmbito da Administração Municipal, os gestores deverão declarar, em suas motivações, que houve busca por soluções sustentáveis em relação ao objeto do certame.\n§ 2º A motivação dos atos do processo licitatório com exigências de natureza sustentável deverá considerar todos os elementos capazes de propiciar a avaliação do custo pela Administração, diante de orçamento detalhado, considerando as práticas e preços de mercado, a definição de métodos, a estratégia de suprimento e o prazo de execução do contrato.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Nas licitações que utilizem como critério de julgamento o tipo melhor técnico ou técnica e preço deverão ser estabelecidos, no edital, critérios objetivos de sustentabilidade ambiental para a avaliação e classificação das propostas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Para efeitos dessa lei são diretrizes para o fomento das licitações sustentáveis, entre outras:\nI - menor impacto sobre recursos naturais (flora, fauna, solo, água, ar);\nII - preferência para materiais, tecnologias e matérias-primas de origem local;\nIII - maior eficiência na utilização de recursos naturais como água e energia;\nIV - maior geração de empregos, preferencialmente com mão de obra local;\nV - maior vida útil e menor custo de manutenção do bem e da obra;\nVI - uso de inovações que reduzam a pressão sobre recursos naturais; e\nVII - origem ambientalmente regular dos recursos naturais utilizados nos bens, serviços e obras.\nVIII - viabilização de coleta e restituição dos resíduos sólidos ao setor empresarial pertencente à cadeia de fornecimento de produtos e serviços para reaproveitamento, em seu ciclo ou em outros ciclos produtivos, ou outra destinação final ambientalmente adequada, através de logística reversa ou outros meios similares.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## Capítulo II DAS OBRAS PÚBLICAS SUSTENTÁVEIS\nArt. 7º Nos termos do art. 12 da Lei Federal nº 8.666, de 1993, as especificações e demais exigências do projeto básico ou executivo para contratação, em âmbito municipal, de obras e serviços de engenharia devem ser elaborados visando à economia da manutenção e operacionalização da edificação, a redução do consumo de energia e água, bem como a utilização de tecnologias e materiais que reduzam o impacto ambiental, entre as quais:\nI - uso de equipamentos de climatização mecânica, ou de novas tecnologias de resfriamento do ar, que utilizem energia elétrica, apenas nos ambientes aonde for indispensável;\nII - automação da iluminação do prédio projeto de iluminação, interruptores, iluminação ambiental, iluminação tarefa, uso de sensores de presença;\nIII - uso exclusivo de lâmpadas de LED compactas ou tubulares de alto rendimento e de luminárias eficientes;\nIV - energia solar, ou outra energia limpa para aquecimento de água;\nV- sistema de medição individualizado de consumo de água e energia;\nVI - sistema de reuso de água e de tratamento de efluentes gerados;\nVII - diversificação da matriz de abastecimento de água por meio da utilização de fontes alternativas de água não potável, com o possível aproveitamento de águas de chuva, pluviais, de rebaixamento de lençol freático, claras, cinzas e negras, agregando ao sistema hidráulico elementos que possibilitem a captação, transporte, armazenamento e seu aproveitamento, quando possível e conforme a característica do insumo captado;\nVIII - utilização de materiais que sejam reciclados, reutilizados e biodegradáveis, e que reduzam a necessidade de manutenção;\nIX - utilização de materiais reciclados oriundos dos resíduos sólidos da construção civil e de demolição, ampliando-se, sempre que possível, o número de itens de insumos e/ou materiais nas tabelas de custos administrativos;\nX - comprovação da origem da madeira a ser utilizada na execução da obra ou serviço.\n§ 1º Deve ser priorizado o emprego de mão-de-obra, materiais, tecnologias e matériasprimas de origem local para execução, conservação e operação das obras públicas.\n§ 2º Os projetos de que trata o caput dessa lei deverão contemplar programas de descarte adequado de resíduos sólidos da construção civil em conformidade com os preceitos especificados pela legislação e órgãos competentes.\n§ 3º Os instrumentos convocatórios e contratos de obras e serviços de engenharia deverão exigir agregados reciclados nas obras contratadas, sempre que existir a oferta de agregados reciclados, capacidade de suprimento e custo inferior em relação aos agregados naturais, bem como o fiel cumprimento do programa de descarte de resíduos sólidos, sob pena de multa, na forma prevista no instrumento convocatório ou no contrato, limitada a 30% (trinta por cento) do valor global, sem prejuízo de eventual suspensão temporária de participação em licitação e impedimento de contatar com a Administração, por prazo não superior a 2 (dois) anos, estabelecendo, para efeitos de fiscalização, que todos os resíduos removidos deverão estar acompanhados de controle de tais resíduos seguindo as normas técnicas aplicáveis, disponibilizando campo específico na planilha de composição dos custos.\n§ 4º No projeto básico ou executivo para contratação de obras e serviços de engenharia, devem ser observadas as normas e recomendações técnicas aplicáveis, tais como os parâmetros do Instituto Nacional de Metrologia, Normalização e Qualidade Industrial - INMETRO e as normas ISO nº 14.000 da Organização Internacional para a Padronização (\"International Organization for Standardization\").\n§ 5º Quando a contratação envolve a utilização de bens e as empresas fornecedoras forem detentoras das certificações supramencionadas, o instrumento convocatório, além de estabelecer diretrizes sobre a área de gestão ambiental dentro de empresas de bens, deverá exigir a comprovação de que o licitante adota práticas de desfazimento sustentável ou reciclagem dos bens que forem inservíveis para o processo de reutilização, inclusive práticas de logística reversa pertinentes.\n§ 6º Os projetos de que trata o caput dessa lei deverão contemplar uma análise da viabilidade técnica, econômica e ambiental para a adoção de soluções técnicas prediais para a conservação da água, considerando a mitigação de riscos potenciais Capítulo III DOS BENS E SERVIÇOS\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Os órgãos e entidades da Administração Pública Municipal direta, autárquica e fundacional, quando da aquisição de bens, poderão exigir os seguintes critérios de sustentabilidade ambiental:\nI - que os bens sejam constituídos, no todo ou em parte, por material reciclado, atóxico, biodegradável, conforme as normas técnicas aplicáveis;\nII - que sejam observados os requisitos ambientais para a obtenção de certificação pelos órgãos competentes como produtos sustentáveis ou de menor impacto ambiental em relação aos seus similares;\nIII - que os bens devam ser, preferencialmente, acondicionados em embalagem individual adequada, com o menor volume possível, que utilize materiais recicláveis, de forma a garantir a máxima proteção durante o transporte e o armazenamento; e\nIV - que os bens não contenham substâncias perigosas em concentração acima da recomendada na diretiva RoHS (\"Restriction of Certain Hazardous Substances\") e outras diretivas similares, tais como mercúrio (Hg), chumbo (Pb), cromo hexavalente (Cr(VI)), cádmio (Cd), bifenil-polibromados (PBBs), éteres difenil-polibromados (PBDEs).\n§ 1º A comprovação do disposto neste artigo poderá ser feita mediante apresentação de certificação emitida por instituição pública oficial ou instituição credenciada, ou por qualquer outro meio de prova que ateste que o bem fornecido cumpre com as exigências do edital.\n§ 2º O edital poderá estabelecer que, selecionada a proposta, antes da assinatura do contrato, em caso de inexistência de certificação que ateste a adequação, o órgão ou entidade contratante poderá realizar diligências para verificar a adequação do produto às exigências do ato convocatório, correndo as despesas por conta da licitante selecionada. O edital ainda deve prever que, caso não se confirme a adequação do produto, a proposta selecionada será desclassificada.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Os editais para a contratação de serviços deverão prever que as empresas contratadas adotarão, quando possível, as seguintes práticas de sustentabilidade na execução dos serviços, quando couber:\nI - uso de produtos de limpeza e conservação de superfícies e objetos inanimados que obedeçam às classificações e especificações determinadas pela ANVISA;\nII - adoção de medidas para evitar o desperdício de água;\nIII - observação da legislação quanto aos equipamentos de limpeza que gerem ruído no seu funcionamento;\nIV - fornecimento, aos empregados, de equipamentos de segurança que se fizerem necessários, para a execução de serviços;\nV - realização de um programa interno de treinamento de seus colaboradores, nos três primeiros meses de execução contratual, para redução de consumo de energia elétrica, de consumo de água e redução de produção de resíduos sólidos observados as normas ambientais vigentes;\nVI - realização de separação dos resíduos recicláveis descartados pelos órgãos e entidades da Administração Pública Municipal direta, autárquica e fundacional, na fonte geradora, e a sua destinação apropriada; e\nVIII - previsão de destinação ambiental adequada de materiais passíveis de logística reversa, segundo a legislação vigente.\nParágrafo único. O disposto neste artigo não impede que os órgãos ou entidades contratantes estabeleçam nos editais e contratos, exigências de observância de outras práticas de sustentabilidade ambiental, desde que justificadas.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10º",
+       "kind": "article",
+       "text": "Art. 10º Os órgãos e entidades da Administração Pública Municipal direta, autárquica e fundacional deverão disponibilizar os bens considerados ociosos, e que não tenham previsão de utilização ou alienação, para doação a outros órgãos e entidades públicas de qualquer esfera pública, respeitado a legislação vigente, fazendo publicar a relação dos bens nos termos do quê trata o art. 11.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11º",
+       "kind": "article",
+       "text": "## Capítulo IV DISPOSIÇÕES FINAIS\nArt. 11º A Prefeitura Municipal de Santa Cruz do Capibaribe disponibilizará um portal específico em sua página de internet, uma plataforma digital para realizar divulgação de:\nI - listas dos bens, serviços e obras contratados com base em requisitos de sustentabilidade ambiental pelos órgãos e entidades da administração pública municipal;\nII - banco de editais sustentáveis;\nIII - boas práticas de sustentabilidade ambiental\nIV - boas práticas de sustentabilidade ambiental\nV - divulgação de programas e eventos nacionais e internacionais; e\nVI - divulgação de planos de sustentabilidade ambiental das contratações dos órgãos e entidades da administração pública federal, estadual e municipal.\n§ 1º Os órgãos e entidades da Administração Pública Municipal direta, autárquica e fundacional deverão alimentar, mensalmente, a base de dados do portal supra referido.\n§ 2º Antes de iniciar um processo de aquisição, os órgãos e entidades da Administração Pública Municipal direta, autárquica e fundacional deverão verificar a disponibilidade e a vantagem de reutilização de bens, por meio de consulta à plataforma digital acima mencionada.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12º",
+       "kind": "article",
+       "text": "Art. 12º Os órgãos e entidades da Administração Pública Municipal direta, autárquica e fundacional, quando da formalização, renovação ou aditamento de convênios ou instrumentos congêneres, deverão inserir cláusulas que determinem à parte ou partícipe a observância do disposto nessa lei, no que couber.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13º",
+       "kind": "article",
+       "text": "Art. 13º O Executivo regulamentará a presente lei no prazo de 60 (sessenta) dias.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14º",
+       "kind": "article",
+       "text": "Art. 14º As despesas correrão por conta das disposições orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15º",
+       "kind": "article",
+       "text": "Art. 15º Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 23 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.498, de 23 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03497",
+   "short": "Lei 3497/2022",
+   "title": "Lei nº 3.497, de 23 de setembro de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3241",
+   "first_law": "lei-2022-03497",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-23",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/3241/lei_3.497-2022_-_institui_a_campanha_permanente_de_conscientizacao_do_uso_saudavel_das_redes_sociais_e_combate_ao_cyberbullyng_e_da_outras_providencias..pdf",
+     "sha256": "41777bf7a7cbadb78d77b9473475c370490e13a68d2931aa0af02b1758e7e0e0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.497/2022 Institui a Campanha Permanente de Conscientização do Uso Saudável das Redes Sociais e Combate ao Cyberbullyng e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 259/2021-Leg., de autoria do Exmo. Vereador José Ademir Pereira:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no âmbito do Município de Santa Cruz do Capibaribe - PE, a Campanha Permanente de Conscientização do Uso Saudável das Redes Sociais e Combate ao Cyberbullyng, sendo intensificada anualmente durante o mês de setembro, mês da valorização da vida e prevenção ao suicídio quando realizada a campanha \"setembro Amarelo\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para efeitos desta Lei entende-se por Cyberbullyng o uso de tecnologias de informação e comunicação para dar apoio a comportamentos deliberados, repetidos e hostis, praticados por um indivíduo ou um grupo, com a intenção de prejudicar, intimidar, agredir, causar dor, angústia ou humilhação à vítima.\nParágrafo único: Ficam a critérios das secretarias responsáveis desenvolverem as seguintes atividades que visibilize a campanha, entre outras:\nI - iluminação de prédios públicos com luzes de cor amarela;\nII - promoção de palestras, eventos e atividades educativas alusivas ao tema;\nIII - veiculação da campanha nas mídias e sites da prefeitura e disponibilização à população de informações em banners, folders e outros materiais ilustrativos e exemplificativos sobre a conscientização do uso saudável das redes sociais e combate ao cyberbullyg que contemplem a generalidade do tema; e\nIV - realização de atos possíveis e úteis para a obtenção dos objetivos da campanha.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ficam as escolas públicas e privadas de ensino do município de Santa Cruz do Capibaribe a contemplarem projetos com palestras, seminários e/ou outros meios de exposição e ensino com o objetivo de conscientizar o uso saudável das redes sociais e combate ao cyberbullyng.\nParágrafo único. Os projetos do caput deste artigo podem incluir em suas pautas os crimes cibernéticos, além de matérias similares que eduquem acerca de como diagnosticar, denunciar e evitar práticas de agressão na internet.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 23 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.497, de 23 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03496",
+   "short": "Lei 3496/2022",
+   "title": "Lei nº 3.496, de 13 de setembro de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3191",
+   "first_law": "lei-2022-03496",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-13",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/3191/lei_3.496-2022_-_altera_a_lei_municipal_no_3.386-2022_em_seu_artigo_3o_e_da_outras_providencias..pdf",
+     "sha256": "2fd93f3f4e24769c6c578cc84d3d547c21f30b8ea0d82fc5a4c8b83fdc381c63",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.496/2022 Altera a Lei Municipal nº 3.386/2022 em seu artigo 3º, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 83/2022-Leg., de autoria do Exmo. Vereador Flávio Humberto Pontes da Silva:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica suprimido em sua totalidade o artigo 3º da Lei Municipal nº 3.386/2022, que dispunha o seguinte:\n\"Art. 3º A Secretaria de Serviços Públicos cobrará uma \" Taxa\" simbólica, para entregar a Metralha requerida e deferida pela própria Secretaria, em papel timbrado, com assinatura, carimbo e matrícula dos responsáveis.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 13 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.496, de 13 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03495",
+   "short": "Lei 3495/2022",
+   "title": "Lei nº 3.495, de 9 de setembro de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/3190",
+   "first_law": "lei-2022-03495",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-09",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/3190/lei_3.495-2022_-_implementa_a_obrigatoriedade_de_capacitacao_dos_professores_da_rede_de_ens.pdf",
+     "sha256": "f3da19bbdab9da2e07961512d77cb1895186efbd4ad8479ffc45d779f8efe261",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.495/2022 Implementa a obrigatoriedade de capacitação dos professores da rede de ensino publica ou privada para atuação na promoção da igualdade racial, no âmbito do município de Santa Cruz do Capibaribe/PE, e dá outras providencias.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 09/2022-Leg., de autoria do Exmo. Vereador Julio César Gomes de Oliveira:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Institui a obrigatoriedade dos professores da rede pública e privada do município de Santa Cruz do Capibaribe/PE receberem, anualmente, capacitação para atuação na promoção da igualdade racial.\n§1º A capacitação é obrigatória aos professores que lecionam na educação infantil, ensino fundamental e ensino médio.\n§2º A carga horária dos cursos de capacitação deve ser de, no mínimo, 08 (oito) horas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Conselho Municipal de Política Racial ou o órgão competente para a temática das relações étnico-raciais no município será o responsável, em conjunto com a Secretaria Municipal de Educação, pela elaboração das diretrizes do curso e pela fiscalização de seu oferecimento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta lei correrão à conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei entra em vigor na data de sua publicação.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 9 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.495, de 9 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03478",
+   "short": "Lei 3478/2022",
+   "title": "Lei nº 3.478, de 8 de julho de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/1996",
+   "first_law": "lei-2022-03478",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-08",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/1996/lei_3.478-2022_.pdf",
+     "sha256": "e40356b92ffca5fa7877338b5b32d34e790a55393052805d20a6cc59415254c7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.478/2022 Dispõe sobre a obrigatoriedade de inclusão de alimentos da agricultura familiar, preferencialmente de produção com base agroecológica ou orgânica, na alimentação fornecida aos pacientes dos hospitais da rede pública de Santa Cruz do Capibaribe.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 269/2021-Leg., de autoria do Exmo. Vereador Emanuel Souza Ramos:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta lei dispõe sobre a inclusão de alimentos da agricultura familiar, preferencialmente de produção com base agroecológica ou orgânica, na alimentação da rede hospitalar municipal, estabelece critérios para esta inclusão e dá outras providências.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica instituída a obrigatoriedade de inclusão de alimentos da agricultura familiar e do empreendedor familiar rural ou suas organizações, nos termos da Lei Federal nº 11.326/2006, preferencialmente de produção com base agroecológica ou orgânica, na alimentação fornecida nos hospitais públicos municipais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Entende-se por alimento orgânico ou de base agroecológica aquele produzido nos termos da Lei Federal nº 10.831, de 23 de dezembro de 2003, ou a norma que vier a substituí-la, devidamente certificado ou produzido por agricultores familiares, que façam parte de uma Organização de Controle Social - OCS, cadastrada no Ministério da Agricultura, Pecuária e Abastecimento - MAPA, e tenham sido inscritos no Cadastro Nacional de Produtores Orgânicos ou em outro que venha a ser instituído no âmbito federal.\nParágrafo único. A certificação orgânica deverá ser atestada por Organismo de Avaliação da Conformidade ou Organismo Participativo de Avaliação da Conformidade - OPAC devidamente credenciado pelo Ministério da Agricultura, Pecuária e Abastecimento - MAPA, nos termos da legislação federal vigente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A implantação integral desta lei será feita de forma gradativa, em um prazo de até três anos a partir da sanção desta, até que o volume de alimentos oriundos da produção pela agricultura familiar, preferencialmente agroecológica ou orgânica, alcance um mínimo de 30% do total de insumos necessários para alimentação hospitalar da rede pública do município.\nParágrafo único. A adequação de diferentes regimes administrativos na gestão hospitalar pública se dará nos seguintes termos:\nI - para unidades hospitalares da administração direta e Hospital do Servidor Público Municipal, seguirá um plano progressivo a ser elaborado pelo Executivo Municipal, em conjunto com a sociedade civil organizada do município de Santa Cruz do Capibaribe, a ser publicado no Diário Oficial dentro de um prazo de 180 dias a partir da sanção deste projeto.\nII - para unidades com contratos de gestão celebrados com Organizações Sociais, a matéria presente nesta lei será inserida nos termos do contrato em casos de renovação ou estabelecimento de novos, a contar a partir da sanção desta lei.\nIII - na hipótese de contratos de aquisição de gêneros alimentícios e/ou refeições por empresas terceirizadas, deverão conter cláusulas contratuais que se adequem aos termos da lei, prevendo sua nulidade em caso do não cumprimento do previsto nesta lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Poderão ser adquiridos alimentos de agricultores familiares em processo de transição agroecológica, desde que situados no município de Santa Cruz do Capibaribe.\n§ 1º Entende-se por transição agroecológica processo gradual de mudança de práticas e de manejo de agroecossistemas, tradicionais ou convencionais, por meio de transformação das bases produtivas e sociais do uso da terra e dos recursos naturais, que levem a sistemas de agricultura que incorporem princípios e tecnologias de base agroecológica, conforme Decreto Federal nº 7.794/2012 que institui a Política Nacional de Produção Orgânica.\n§ 2º O processo de transição agroecológica deverá ser comprovado mediante protocolo válido, atestado pelo órgão municipal competente de agricultura e abastecimento na cidade de Santa Cruz do Capibaribe ou estado de Pernambuco.\n§ 3º Entende-se como produção de base ecológica aquela que não utiliza nem fertilizantes sintéticos de alta solubilidade, nem agrotóxicos de alta solubilidade, nem reguladores de crescimento e aditivos sintéticos na alimentação animal e nem organismos geneticamente modificados.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Terão preferência de compra os alimentos produzidos pela agricultura familiar nos seguintes regimes e localidades, na seguinte ordem:\nI - agroecológicos e/ou orgânicos do município de Santa Cruz do Capibaribe, nos termos do art.3;\nII - em transição agroecológica no município de Santa Cruz do Capibaribe, nos termos do §2º, do art. 5;\nIII - agroecológicos e/ou orgânicos do estado de Pernambuco, nos termos do art.3\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Em caso de não atendimento integral da demanda, fica permitida a realização de licitação pública, nos termos da legislação vigente, para aquisição de alimentos de quaisquer produtores agricultores familiares que se adequem aos termos da Lei Federal nº 11.326/2006.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Fica o Poder Executivo Municipal responsável pela divulgação de informações referentes à implantação e ao cumprimento desta lei em sítio eletrônico a ser definido pelo órgão\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º As despesas decorrentes da implantação desta lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10º",
+       "kind": "article",
+       "text": "Art. 10º O Poder Executivo regulamentará esta Lei no prazo máximo de 180 (cento e oitenta) dias, a contar de sua publicação.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11º",
+       "kind": "article",
+       "text": "Art. 11º Esta lei entra em vigor na data da publicação.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 8 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.478, de 8 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03477",
+   "short": "Lei 3477/2022",
+   "title": "Lei nº 3.477, de 8 de julho de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/1995",
+   "first_law": "lei-2022-03477",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-08",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/1995/lei_3.477-2022_-dispoe_sobre_a_obrigatoriedade_da_analise_do_saneamento_nas_ruas_antes_de_serem_pavimentadas_com_qualquer_natureza_de_materia-prima..pdf",
+     "sha256": "917af99c609870f94c8cc4d1a9ba8a93169dcfe80bb7dc979c359cfecfe7810c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.477/2022 Dispõe sobre a obrigatoriedade da análise do saneamento nas ruas antes de serem pavimentadas com qualquer natureza de matéria-prima.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 109/2021-Leg., de autoria do Exmo. Vereador José Climério Neto:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo municipal obrigado a proceder análise feita por equipe profissional qualificada do saneamento básico nas ruas que forem ser pavimentadas com qualquer natureza de matéria-prima.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A referida análise deverá ser efetuada e apresentado relatório conclusivo ao Poder Executivo Municipal antes da efetiva realização da obra, sob pena de responsabilização do Chefe do Poder Executivo caso não seja apresentado relatório e o Município venha a ter que repetir o serviço ou concertar os problemas causados posteriormente.\nParágrafo Único: O relatório do qual trata este artigo deverá ser feito pela Secretaria responsável pelo saneamento básico e amplamente divulgado nos meios possíveis para que a população tenha ciência de como está a rua que deverá receber a pavimentação de qualquer natureza de matéria-prima.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 8 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.477, de 8 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03476",
+   "short": "Lei 3476/2022",
+   "title": "Lei nº 3.476, de 8 de julho de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/1994",
+   "first_law": "lei-2022-03476",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-08",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/1994/lei_3.476-2022_-que_dispoe_sobre_a_exigencia_de_implantacao_de_banheiros_quimicos_em_eventos_promovidos_em_via_publica_nesta_cidade_e_da_outras_providencias.pdf",
+     "sha256": "9441cc27c1762d0224a207f4bb3858423e73516323b436d8702994e3087fc494",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.476/2022 Que dispõe sobre a exigência de implantação de Banheiros Químicos em eventos promovidos em via pública nesta cidade e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 65/2021-Leg., de autoria do Exmo. Vereador José Ailton Oliveira Borges:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica determinada a obrigatoriedade de implantação de BANHEIROS QUÍMICOS, em qualquer tipo de evento promovido em áreas públicas deste município.\nParágrafo Único. Fica o Chefe do Poder Executivo responsável pelo cumprimento do referido Projeto de Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 8 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.476, de 8 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
