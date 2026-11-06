@@ -1,0 +1,110 @@
+{
+ "country": {
+  "code": "BR-PE-SANTA-CRUZ-DO-CAPIBARIBE",
+  "name": "Santa Cruz do Capibaribe",
+  "slug": "brazil-santa-cruz-do-capibaribe-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Santa Cruz do Capibaribe (SAPL)",
+   "email": "sapl@santacruzdocapibaribe.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Santa Cruz do Capibaribe, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.santacruzdocapibaribe.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Santa Cruz do Capibaribe, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Santa Cruz do Capibaribe, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.santacruzdocapibaribe.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "1 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2022-03413": {
+   "label": "Lei nº 3.413, de 16 de maio de 2022",
+   "title": "Estabelece Assistência Técnica em Arquitetura, Urbanismo e Engenharia para Projeto e a Construção de Habitação de Interesse Social às Famílias de Baixa Renda do Município de Santa Cruz do Capibaribe.",
+   "kind": "law",
+   "enacted": "2022-05-16",
+   "published": null,
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/1913",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2022-03413",
+   "short": "Lei 3413/2022",
+   "title": "Lei nº 3.413, de 16 de maio de 2022",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/1913",
+   "first_law": "lei-2022-03413",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-16",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2022/1913/lei_3.413-2022_-estabelece_assistencia_tecnica_em_arquitetura_urbanismo_e_engenharia_para_projeto_e_a_construcao_de_habitacao_de_interesse_social.pdf",
+     "sha256": "78c174a027a54b88d13e3c50b1e235a11a3fbf122252b70d93885ff8e9c3f209",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.413/2022 Estabelece Assistência Técnica em Arquitetura, Urbanismo e Engenharia para Projeto e a Construção de Habitação de Interesse Social às Famílias de Baixa Renda do Município de Santa Cruz do Capibaribe.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei 201/2021-Leg., de autoria dos Exmos.\nVereadores José Ademir Pereira e Gilson José Julião:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei Estabelece o direito as famílias de baixa renda à assistência pública e gratuita em arquitetura, urbanismo e engenharia para projeto e a construção de habitação de interesse social, como parte integrante do direito social à moradia no município de Santa Cruz do Capibaribe.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As famílias com renda mensal de até 3 (três) salários mínimos, residentes em Santa Cruz do Capibaribe têm o direito à assistência técnica pública e gratuita para o projeto e a construção de habitação de interesse social para sua própria moradia.\n§1º O direito à assistência técnica prevista no caput deste artigo abrange todos os trabalhos de projeto, acompanhamento e execução da obra a cargo dos profissionais das áreas de arquitetura, urbanismo e engenharia necessários para edificação, reforma ampliação ou regularização fundiária da habitação.\n§2º Além de assegurar o direito à moradia e assistência técnica de que trata este artigo, esta Lei objetiva as seguintes diretrizes:\nI - aperfeiçoar e qualificar o uso e o aproveitamento racional do espaço edificado e de seu entorno, bem como dos recursos humanos, técnicos e econômicos empregados no projeto e na construção da habitação;\nII - formalizar o processo de edificação reforma ou ampliação da habitação perante o poder público municipal e outros órgãos públicos;\nIII - evitar a ocupação de área de risco e de interesse ambiental; e\nIV - propiciar e qualificar a ocupação do sitio urbano em consonância com a legislação urbanística e ambiental.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A garantia do direito previsto no art. 2º desta Lei, deve ser efetivada mediante o apoio da secretaria responsável pelas políticas habitacionais para a execução de serviços permanentes e gratuitos de assistência técnica nas áreas de arquitetura, urbanismo e engenharia.\n§1º A assistência técnica pode ser oferecida diretamente às famílias, cooperativas, associações de moradores ou outros grupos organizados que as representes.\n§2º Os serviços de assistência técnica devem priorizar as iniciativas a serem implantadas:\nI - sob regime de mutirão;\nII - em zonas habitacionais declaradas por Lei como de interesse social.\n§3º - as ações da secretaria responsável pelas políticas habitacionais para atendimento do disposto no caput deste artigo devem ser planejadas de forma coordenada e sistêmica, a fim de evitar sobreposições ou conflitos com outros órgãos municipais e aperfeiçoar resultados.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os serviços de assistência técnica objeto de convênio ou termo de parceria com a União, Estado de Pernambuco, Instituições de Ensino Superior ou Organizações não Governamentais devem ser prestados por profissionais das áreas de Arquitetura, Urbanismo e Engenharia que atuem como:\nI - servidores públicos da União ou do Estado de Pernambuco;\nII - integrantes de equipes de organizações não governamentais sem fins lucrativos;\nIII - profissionais inscritos em programa de residência acadêmica em arquitetura, urbanismo e engenharia ou em programa de extensão universitária, por meio de escritório-modelos ou escritórios públicos com atuação na área; e\nIV - profissionais autónomos ou integrantes de equipes de pessoa jurídica, previamente credenciados, selecionados e contratados pela secretaria responsável pelas políticas habitacionais do município.\n§1º Na seleção e contratação dos profissionais na forma do inciso IV do caput deste artigo, deve ser garantida a participação das entidades profissionais de arquitetos e engenheiros, mediante convênio ou termo de parceria com ente público responsável.\n§2º Em qualquer das modalidades de atuação previstas no caput deste artigo, deve ser assegurada a devida anotação de responsabilidade técnica.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Com o objetivo de capacitar os profissionais e a comunidade usuária para a prestação dos serviços de assistência técnica previsto por esta Lei, podem ser firmado convênio ou termo de parceria entre o ente público responsável e as entidades promotoras de programas de capacitação profissional, residência ou extensão universitária nas áreas de arquitetura, urbanismo e engenharia.\nParágrafo Único. Os convênios ou termo de parceria previsto no caput deste artigo devem prever a busca de inovação tecnológica, a formulação de metodologias de caráter participativo e a democratização do conhecimento.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os serviços de assistência técnicas previstas por esta Lei devem ser custeados por recursos de fundos municipais direcionados à habitação de interesse social, por recursos públicos orçamentários ou por recurso privado.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Santa Cruz do Capibaribe, Estado de Pernambuco, 16 de maio de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.413, de 16 de maio de 2022; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
