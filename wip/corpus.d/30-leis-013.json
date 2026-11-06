@@ -1,0 +1,532 @@
+{
+ "country": {
+  "code": "BR-PE-SANTA-CRUZ-DO-CAPIBARIBE",
+  "name": "Santa Cruz do Capibaribe",
+  "slug": "brazil-santa-cruz-do-capibaribe-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Santa Cruz do Capibaribe (SAPL)",
+   "email": "sapl@santacruzdocapibaribe.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Santa Cruz do Capibaribe, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.santacruzdocapibaribe.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Santa Cruz do Capibaribe, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Santa Cruz do Capibaribe, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.santacruzdocapibaribe.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "9 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-03713": {
+   "label": "Lei nº 3.713, de 9 de agosto de 2023",
+   "title": "INSTITUI O PROGRAMA MUNICIPAL DE DIVULGAÇÃO PREVENÇÃO E TRATAMENTO DO CERATOCONE.",
+   "kind": "law",
+   "enacted": "2023-08-09",
+   "published": "2023-08-09",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/6048",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03674": {
+   "label": "Lei nº 3.674, de 12 de junho de 2023",
+   "title": "Institui o Programa Farma PET, que dispõe acerca do recebimento de doações, coleta, reaproveitamento, seleção, armazenamento, distribuição gratuita e descarte de produtos de uso veterinário no âmbito no Município de Santa Cruz do Capibaribe.",
+   "kind": "law",
+   "enacted": "2023-06-12",
+   "published": "2023-06-12",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/5795",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03673": {
+   "label": "Lei nº 3.673, de 9 de junho de 2023",
+   "title": "Denomina nome de Rua INÁCIO PACA DA SILVA (SEU SABÃO), a Rua Projeta nº 22, Cód. Log. 01358-7, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, em nosso município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-06-09",
+   "published": "2023-06-09",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/5794",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03672": {
+   "label": "Lei nº 3.672, de 9 de junho de 2023",
+   "title": "EMENTA: DENOMINA NOME DO BINARIO DA MODA DULCINA GOMES FEITOSA (CIDA FEITOSA) NO MUNICÍPIO DE SANTA CRUZ DO CAPIBARIBE-PE E DA OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2023-06-09",
+   "published": "2023-06-09",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/5787",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03671": {
+   "label": "Lei nº 3.671, de 9 de junho de 2023",
+   "title": "Denomina nome de Rua MARIA OLINDA XAVIER, a Rua Projeta nº 26, Cód. Log. 01360-9, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, em nosso município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-06-09",
+   "published": "2023-06-09",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/5785",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03670": {
+   "label": "Lei nº 3.670, de 9 de junho de 2023",
+   "title": "Denomina nome de Rua JOSÉ IVANILDO GONÇALVES FILHO, a Rua Projeta nº 17, Cód. Log. 01357-9, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, em nosso município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-06-09",
+   "published": "2023-06-09",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/5784",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03669": {
+   "label": "Lei nº 3.669, de 9 de junho de 2023",
+   "title": "Denomina nome de Rua CARLOS ANTÔNIO MAIA, a Rua Projeta nº 15, Cód. Log. 01356-0, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, em nosso município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-06-09",
+   "published": "2023-06-09",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/5783",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03668": {
+   "label": "Lei nº 3.668, de 9 de junho de 2023",
+   "title": "Denomina nome de Rua ANTÔNIO CIRILO LEITE, a Rua Projeta nº 25, Cód. Log. 01359-5, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, em nosso município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-06-09",
+   "published": "2023-06-09",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/5782",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2023-03667": {
+   "label": "Lei nº 3.667, de 9 de junho de 2023",
+   "title": "Denomina nome de Rua PEDRO DA SILVA NEVES, a Rua Projeta nº 11, Cód. Log. 01355-2, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, em nosso município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2023-06-09",
+   "published": "2023-06-09",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/5780",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-03713",
+   "short": "Lei 3713/2023",
+   "title": "Lei nº 3.713, de 9 de agosto de 2023",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/6048",
+   "first_law": "lei-2023-03713",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-08-09",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2023/6048/lei_3.713-2023-_institui_o_programa_municipal_de_divulgacao_prevencao_e_tratamento_do_ceratocone..pdf",
+     "sha256": "8fde54b8cc7761f4d21a01af28e730f20518f20af9d198d062c5e0d1ae2cb82e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.713/2023 Institui o Programa Municipal de Divulgação Prevenção e Tratamento do Ceratocone.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei nº 62/2023, de autoria do Exmo. Vereador José Manoel da Silva.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o programa municipal de divulgação prevenção e tratamento do ceratocone em nosso município de Santa Cruz do Capibaribe-PE.\n1º O programa de que trata o ceratocone tem por objetivos:\nI - informar todos os cidadãos sobre as principais causas e sintomas da doença;\nII - prover e capacitar profissionais da área da saúde.\n2º Entende-se por ceratocone, para os fins desta Lei, a ectasia corneana não inflamatória caracterizada por um afinamento progressivo da porção central da córnea, dando-lhe um formato mais cônico do que sua curvatura normal e provocando distorção substancial da visão.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O programa de que trata esta Lei desenvolverá ações e projetos para atingir os seus fins, entre os quais:\nI - campanha informativa, da qual constem:\na) os sintomas da doença;\nb) as faixas etárias de maior incidência;\nc) os cuidados básicos com higiene, especialmente com relação a crianças com síndrome de Down;\nII - divulgação das informações previstas no inciso I, por meio de:\na) inserções nas mídias de grande veiculação;\nb) confecção de cartilhas explicativas e cartazes, a serem distribuídos e afixados nas unidades públicas de saúde;\nc) elaboração de vídeos, demonstrando as terapias adequadas, a serem apresentados em palestras e cursos de capacitação de profissionais da área da saúde;\nIII - promover ampla campanha de doação de órgãos, especialmente de córnea, com vistas a manter a captação em número adequado à demanda;\nIV - promover cursos de atualização e reciclagem sobre a doença, voltados aos profissionais da área de saúde da rede pública, visando ao aperfeiçoamento e à atualização técnico-científicos;\nV - prover as unidades públicas de saúde do município de profissionais capacitados para reconhecer os sintomas e tomar as medidas pertinentes, além dos equipamentos necessários para a realização de exames mais acurados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da aplicação desta Lei correrão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Santa Cruz do Capibaribe, 09 de agosto de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.713, de 9 de agosto de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03674",
+   "short": "Lei 3674/2023",
+   "title": "Lei nº 3.674, de 12 de junho de 2023",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/5795",
+   "first_law": "lei-2023-03674",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-12",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2023/5795/lei_3.674-2023-_institui_o_programa_farma_pet_que_dispoe_acerca_do_recebimento_de_doacoes_coleta_reaproveitamento_selecao_armazenamento_distribuicao_gratuita..pdf",
+     "sha256": "6f29ad190b222a1fa6785eef5fc3df3493146de2cffaaa8c1560b1f2db1157e8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.674/2023 Institui o Programa Farma PET, que dispõe acerca do recebimento de doações, coleta, reaproveitamento, seleção, armazenamento, distribuição gratuita e descarte de produtos de uso veterinário no âmbito no Município de Santa Cruz do Capibaribe e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei nº 171/2022, de autoria da Exma. Vereadora Rozângela Maria Dos Santos.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído o Programa Farma PET, destinado ao recebimento de doações, coleta, reaproveitamento, seleção, armazenamento, distribuição gratuita de produtos de uso veterinário, destinação correta e o descarte adequado pelo programa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - São considerados:\nI - produtos de uso veterinário: toda substância química, biológica, biotecnológica ou preparação manufaturada cuja administração seja aplicada de forma individual ou coletiva, direta ou misturada com os alimentos, destinada à prevenção, ao diagnóstico, à cura ou ao tratamento das doenças dos animais, incluindo os aditivos, suplementos promotores, melhoradores da produção animal, medicamentos, vacinas, antissépticos, desinfetantes de ambiente e de equipamentos, pesticidas e todos os produtos que, utilizados nos animais ou no seu habitat, protejam, restaurem ou modifiquem suas funções orgânicas e fisiológicas, ou também os produtos destinados ao embelezamento dos animais.\nII - produtos de uso veterinário que necessitam de cuidados especiais: produtos de natureza biológica, produtos que contenham substâncias sujeitas a controle especial, produtos com ação antiparasitária, antimicrobiana e hormonal e outros produtos submetidos a condições especiais de conservação, manipulação ou emprego, conforme estabelecido pelo Ministério da Agricultura, Pecuária e Abastecimento.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O programa consiste no recebimento de doações e distribuição de produtos e medicamentos de uso veterinário, oriundos de aquisição por parte do Executivo Municipal, da população, clínicas veterinárias, profissionais veterinários, empresas do segmento farmacêutico/veterinário, de apreensões realizadas por órgãos da Administração Pública em decorrência de alguma irregularidade documental, bem como aqueles advindos de TAC - Termo de Ajuste de Conduta judicial e subsequente dispensação, de responsabilidade técnica do médico1veterinário ou farmacêutico veterinário, legalmente registrado no órgão de classe profissional.\nParágrafo único - A verificação da qualidade e das condições de validade dos produtos veterinários doados será realizada por médicos veterinários ou farmacêuticos legalmente habilitados.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° - Os produtos de uso veterinários dos quais trata esta Lei serão distribuídos gratuitamente após avaliação visual da integridade física, qualidade e das condições de validade, mediante prescrição obrigatória de médico veterinário e apresentação da receita veterinária, contendo a posologia adequada, devidamente assinada e com número de registro no Conselho Regional de Medicina Veterinária.\n§ 1° - A incorporação e a entrada no estoque, a avaliação visual da integridade física e do prazo de validade tarefas poderão ser realizadas por voluntários, estagiários estudantes de veterinária ou áreas afins, desde que supervisionadas por profissional responsável Técnico.\n§ 2° - Deverá ser realizado o descarte do produto em que tenha se constatado qualquer vestígio de violação da embalagem primária.\n§ 3° - É vedada a dispensação de produtos de uso veterinário não registrados no Ministério da Agricultura, Pecuária e Abastecimento, exceto os isentos de registro de acordo com a previsão legal.\n§ 4° - Os produtos de uso veterinário que contenham substâncias sujeitas ao controle especial deverão permanecer guardados em área trancada com chave ou outro dispositivo que ofereça segurança, em local exclusivo para este fim, sob a responsabilidade do Responsável Técnico.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° - Os estabelecimentos participantes do programa têm como atribuições:\nI - receber as doações de produtos de uso veterinário;\nII - implantar boas práticas de recebimento, transporte, armazenamento, e transporte para a CAF do município os produtos que tratam esta Lei;\nIII - efetuar a triagem dos produtos de uso veterinário doados ao programa, observando os critérios de avaliação visual da integridade física e do prazo de validade;\nIV - dispensar gratuitamente os produtos de uso veterinário, após proceder rigorosa triagem destes;\nV - implantar fluxograma de coleta e transporte;\nVI - emitir relatórios mensal de gerenciamento das doações, entrada e saídas do estoque e dos descartes, anexo na ficha de cadastro do recebedor.\nVII - cumprir as normas da Política Nacional de Gerenciamento de Resíduos Sólidos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° - São beneficiários do Programa Farma PET:\nI - famílias que comprovem baixa renda, nenhuma renda ou condição de vulnerabilidade social, que possuam animais domésticos;\nII - protetores credenciados junto às Secretarias Municipais competentes;\nIII - organizações não governamentais (ONGs) destinadas ao cuidado com animais.\nIV - animais sob os cuidados das Secretarias Municipais;\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° - Fica proibida a comercialização dos produtos veterinários doados ao Programa Farma PET - Farmácia Veterinária Solidária.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° - Poderão aderir ao programa as organizações não governamentais (ONGs) sem fins lucrativos.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9°",
+       "kind": "article",
+       "text": "Art. 9° - Fica a Administração Pública Municipal responsável quanto à aquisição de quantitativos necessários dos produtos de uso veterinário, no âmbito deste programa.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - Poderão ser realizadas campanhas de conscientização e doação, buscando sensibilizar a população, as autoridades, meios de comunicação, fabricantes, dentre outros.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - Todos os estabelecimentos privados de que trata esta Lei ficam submetidos à fiscalização da Secretaria Municipal de Saúde através da Vigilância Sanitária, Conselho Regional de Medicina Veterinária e Conselho Regional de Farmácia, respeitadas as peculiaridades do programa.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Santa Cruz do Capibaribe, 12 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.674, de 12 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03673",
+   "short": "Lei 3673/2023",
+   "title": "Lei nº 3.673, de 9 de junho de 2023",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/5794",
+   "first_law": "lei-2023-03673",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-09",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2023/5794/lei_3.673-2023-_denomina_nome_de_rua_inacio_paca_da_silva_-_seu_sabao_a_rua_projeta_n_22..pdf",
+     "sha256": "8bf1577ce104f50019b5537a5efae1eac10188917f5c5af17d8cd1f9a88e7d55",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.673/2023 Denomina nome de Rua INÁCIO PACA DA SILVA (SEU SABÃO), a Rua Projeta nº 22, Cód. Log. 01358-7, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, em nosso município e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei nº 23/2023, de autoria do Exmo. Vereador JOSÉ VANDO BRUNA.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada Rua Inácio Paca da Silva (Seu Sabão), a Rua Projetada nº 22, Cód. Log. 01358-7, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Chefe do Poder Executivo autorizado a mandar confeccionar a placa relativa à denominação de que trata o artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCâmara Municipal de Santa Cruz do Capibaribe, 09 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.673, de 9 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03672",
+   "short": "Lei 3672/2023",
+   "title": "Lei nº 3.672, de 9 de junho de 2023",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/5787",
+   "first_law": "lei-2023-03672",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-09",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2023/5787/lei_3.672-2023-_denomina_nome_do_binario_da_moda_dulcina_gomes_feitosa_-_cida_feitosa_no_municipio_de_santa_cruz_do_capibaribe-pe_e_da_outras_providencias..pdf",
+     "sha256": "6c6bb7dcd134c6e4ae32d8ad07b20848c252c79c27634548dad9978c4b5518bf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.672/2023 DENOMINA NOME DO BINARIO DA MODA DULCINA GOMES FEITOSA (CIDA FEITOSA) NO MUNICÍPIO DE SANTA CRUZ DO CAPIBARIBE-PE E DA OUTRAS PROVIDÊNCIAS.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei nº 179/2022, de autoria do Exmo. Vereador JOSÉ CARLOS DA SILVA.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica denominado o BINÁRIO DA MODA DULCINA GOMES FEITOSA (CIDA FEITOSA) localizado por traz do calçadão Miguel Arraes e entre o empreendimento Altas Horas Oultlet nesta cidade de Santa Cruz do Capibaribe- PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° fica autorizado o Chefe do Poder Executivo, determinar ao órgão competente do Município, que proceda a confecção e posterior a fixação da placa alusiva à denominação prevista no Art. 1º bem como comunicar ao correios, para o devido cadastramento do CEP - código de endereçamento postal, a Neoenergia Pernambuco e a Compesa.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta Lei entra em vigor na data de sua publicação.\nCâmara Municipal de Santa Cruz do Capibaribe, 09 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.672, de 9 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03671",
+   "short": "Lei 3671/2023",
+   "title": "Lei nº 3.671, de 9 de junho de 2023",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/5785",
+   "first_law": "lei-2023-03671",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-09",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2023/5785/lei_3.671-2023-_denomina_nome_de_rua_maria_olinda_xavier_a_rua_projeta_n_26_cod._log._01360-9_localizada_no_loteamento_residencial_cruzeiro_bairro_da_palestina..pdf",
+     "sha256": "8703edc2795e91c6179e1ac8195862930bf685e73cd0a5aaec932af6ae85b162",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.671/2023 Denomina nome de Rua MARIA OLINDA XAVIER, a Rua Projeta nº 26, Cód. Log. 01360-9, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, em nosso município e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei nº 19/2023, de autoria do Exmo. Vereador JOSÉ CARLOS DA SILVA.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada Rua Maria Olinda Xavier, a Rua Projetada nº 26, Cód. Log.\n01360-9, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Chefe do Poder Executivo autorizado a mandar confeccionar a placa relativa à denominação de que trata o artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCâmara Municipal de Santa Cruz do Capibaribe, 09 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.671, de 9 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03670",
+   "short": "Lei 3670/2023",
+   "title": "Lei nº 3.670, de 9 de junho de 2023",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/5784",
+   "first_law": "lei-2023-03670",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-09",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2023/5784/lei_3.670-2023-_denomina_nome_de_rua_jose_ivanildo_goncalves_filho_a_rua_projeta_n_17..pdf",
+     "sha256": "cd64d2f881b03abf1c939579b91a7d1c90da5d984cc23126d4248e114d5c8b46",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.670/2023 Denomina nome de Rua JOSÉ IVANILDO GONÇALVES FILHO, a Rua Projeta nº 17, Cód. Log.\n01357-9, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, em nosso município e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei nº 20/2023, de autoria do Exmo. Vereador JOSÉ AUGUSTO MAIA JÚNIOR.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada Rua José Ivanildo Gonçalves Filho, a Rua Projetada nº 17, Cód.\nLog. 01357-9, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Chefe do Poder Executivo autorizado a mandar confeccionar a placa relativa à denominação de que trata o artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCâmara Municipal de Santa Cruz do Capibaribe, 09 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.670, de 9 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03669",
+   "short": "Lei 3669/2023",
+   "title": "Lei nº 3.669, de 9 de junho de 2023",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/5783",
+   "first_law": "lei-2023-03669",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-09",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2023/5783/lei_3.669-2023-_denomina_nome_de_rua_carlos_antonio_maia_a_rua_projeta_n_15_cod._log._01356-0_localizada_no_loteamento_residencial_cruzeiro_bairro_da_palestina..pdf",
+     "sha256": "8caeb9bc21b6cc74654b8fb5d3bbdab0705b3e3d5f297310d061bcb9661e3ef8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.669/2023 Denomina nome de Rua CARLOS ANTÔNIO MAIA, a Rua Projeta nº 15, Cód. Log. 01356-0, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, em nosso município e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei nº 21/2023, de autoria do Exmo. Vereador JOSÉ AUGUSTO MAIA JÚNIOR.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada Rua Carlos Antônio Maia, a Rua Projetada nº 15, Cód. Log.\n01356-0, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Chefe do Poder Executivo autorizado a mandar confeccionar a placa relativa à denominação de que trata o artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCâmara Municipal de Santa Cruz do Capibaribe, 09 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.669, de 9 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03668",
+   "short": "Lei 3668/2023",
+   "title": "Lei nº 3.668, de 9 de junho de 2023",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/5782",
+   "first_law": "lei-2023-03668",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-09",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2023/5782/lei_3.668-2023-_denomina_nome_de_rua_antonio_cirilo_leite_a_rua_projeta_n_25_cod._log._01359-_5..pdf",
+     "sha256": "da538af14627a4681b56d487b478eda6382f3c50d3ba5896acd53b9f9a30df6e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.668/2023 Denomina nome de Rua ANTÔNIO CIRILO LEITE, a Rua Projeta nº 25, Cód. Log. 01359- 5, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, em nosso município e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei nº 22/2023, de autoria do Exmo. Vereador JOSÉ VANDO BRUNA.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada Rua Antônio Cirilo Leite, a Rua Projetada nº 25, Cód. Log.\n01359- 5, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Chefe do Poder Executivo autorizado a mandar confeccionar a placa relativa à denominação de que trata o artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCâmara Municipal de Santa Cruz do Capibaribe, 09 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.668, de 9 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2023-03667",
+   "short": "Lei 3667/2023",
+   "title": "Lei nº 3.667, de 9 de junho de 2023",
+   "url": "https://sapl.santacruzdocapibaribe.pe.leg.br/norma/5780",
+   "first_law": "lei-2023-03667",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-06-09",
+     "source_url": "https://sapl.santacruzdocapibaribe.pe.leg.br/media/sapl/public/normajuridica/2023/5780/lei_3.667-2023-_denomina_nome_de_rua_pedro_da_silva_neves_a_rua_projeta_n_11_cod._log._01355-2..pdf",
+     "sha256": "06d298d3e3810db08287cd31c79dffd78599b620df38c9d1527dd9acf9660bdb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N° 3.667/2023 Denomina nome de Rua PEDRO DA SILVA NEVES, a Rua Projeta nº 11, Cód. Log. 01355-2, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, em nosso município e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DE SANTA CRUZ DO CAPIBARIBE, ESTADO DE PERNAMBUCO, no uso das suas atribuições legais, faz saber que a Câmara Municipal aprovou e ele PROMULGA a seguinte Lei, gerada a partir do Projeto de Lei nº 24/2023, de autoria do Exmo. Vereador FLÁVIO HUMBERTO PONTES DA SILVA.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada Rua Pedro da Silva Neves, a Rua Projetada nº 11, Cód. Log.\n01355-2, localizada no Loteamento Residencial Cruzeiro, Bairro da Palestina, nesta cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Chefe do Poder Executivo autorizado a mandar confeccionar a placa relativa à denominação de que trata o artigo anterior.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.\nCâmara Municipal de Santa Cruz do Capibaribe, 09 de junho de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.667, de 9 de junho de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
